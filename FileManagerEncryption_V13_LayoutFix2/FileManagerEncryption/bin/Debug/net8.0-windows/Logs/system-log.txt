@@ -1,0 +1,24 @@
+﻿[2026-12-21 21:26:28] User=system | Proqram başladıldı
+[2026-12-21 21:26:35] User=nuran123 | Uğurlu giriş
+[2026-12-21 21:26:35] User=nuran123 | Əsas pəncərə açıldı
+[2026-12-21 21:27:16] User=system | Proqram başladıldı
+[2026-12-21 21:27:24] User=nuran123 | Uğurlu giriş
+[2026-12-21 21:27:24] User=nuran123 | Əsas pəncərə açıldı
+[2026-12-21 21:27:31] User=nuran123 | Fayl redaktə edildi | asd
+[2026-12-21 21:28:13] User=nuran123 | Yeni fayl yaradıldı | YeniFayl.txt
+[2026-12-21 21:29:07] User=nuran123 | Yeni fayl yaradıldı | YeniFayl.txt
+[2026-12-21 21:29:47] User=nuran123 | Fayllar zibil qutusuna göndərildi | Say: 1
+[2026-12-21 21:30:12] User=nuran123 | Lokal fayl şifrələndi | C:\Users\user\OneDrive\Desktop\uni\sdf\main.py
+[2026-12-21 21:30:22] User=nuran123 | Lokal fayl deşifrə edildi | C:\Users\user\OneDrive\Desktop\uni\sdf\main.py.enc
+[2026-12-21 21:30:46] User=nuran123 | Fayl redaktə edildi | asd
+[2026-12-21 21:31:12] User=nuran123 | Fayl preview açıldı | asd
+[2026-12-21 21:31:18] User=nuran123 | Fayl preview açıldı | YeniFayl.txt
+[2026-12-21 21:31:43] User=nuran123 | SHA-256 bütövlük yoxlaması | ID=9; Nəticə=OK
+[2026-12-21 21:31:54] User=nuran123 | SHA-256 bütövlük yoxlaması | ID=9; Nəticə=OK
+[2026-12-21 21:32:09] User=nuran123 | Proqramdan çıxış
+[2026-12-21 21:32:24] User=system | Proqram başladıldı
+[2026-12-21 21:46:37] User=system | Proqram başladıldı
+[2026-12-21 21:46:54] User=nuran123 | Uğurlu giriş
+[2026-12-21 21:46:54] User=nuran123 | Əsas pəncərə açıldı
+[2026-12-21 21:48:48] User=system | Proqram başladıldı
+[2026-12-21 21:49:53] User=system | Proqram başladıldı
